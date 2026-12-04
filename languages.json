@@ -135,6 +135,23 @@
             "syntax"
       ],
       "latest_version": "0.1.0"
+    },
+    "ada": {
+      "description": "Ada and SPARK support: Ada and GNAT project (.gpr) highlighting, Ada Language Server integration, Alire and gprbuild commands, gnatprove",
+      "repository": "https://github.com/ovenpasta/fresh-ada",
+      "author": "ovenpasta",
+      "license": "MIT",
+      "keywords": [
+        "ada",
+        "spark",
+        "alire",
+        "gnat",
+        "gpr",
+        "gnatprove",
+        "verification"
+      ],
+      "latest_version": "0.1.0",
+      "fresh_min_version": "0.5.10"
     }
   }
 }
