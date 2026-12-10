@@ -120,7 +120,7 @@
       "author": "Fresh Editor Team",
       "license": "MIT",
       "keywords": ["csv", "tsv", "spreadsheet", "data", "table"],
-      "latest_version": "1.1.0",
+      "latest_version": "1.1.1",
       "fresh_min_version": "0.4.2"
     },
     "decode-lens": {
@@ -138,7 +138,7 @@
       "author": "Fresh Editor Team",
       "license": "MIT",
       "keywords": ["emmet", "html", "css", "abbreviation", "expansion", "productivity"],
-      "latest_version": "1.0.1",
+      "latest_version": "1.0.2",
       "fresh_min_version": "0.2.24"
     },
     "handmade": {
@@ -165,7 +165,7 @@
       "author": "Fresh Editor Team",
       "license": "MIT",
       "keywords": ["spell", "spellcheck", "hunspell", "aspell", "dictionary"],
-      "latest_version": "1.0.1",
+      "latest_version": "1.0.2",
       "fresh_min_version": "0.2.4"
     }
   }
