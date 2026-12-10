@@ -1,7 +1,7 @@
 {
   "$schema": "./schemas/registry.schema.json",
   "schema_version": 1,
-  "updated": "2026-01-25T13:00:00Z",
+  "updated": "2026-12-10T00:00:00Z",
   "packages": {
     "catppuccin": {
       "description": "Catppuccin theme variants (Latte, Frappe, Macchiato, Mocha) - soothing pastel themes",
@@ -38,6 +38,15 @@
       "keywords": ["color-theme", "theme", "monokai", "dark", "classic"],
       "latest_version": "1.0.0",
       "fresh_min_version": "0.1.75"
+    },
+    "adwaita": {
+      "description": "Adwaita theme variants (Light, Dark) - the default GNOME desktop theme",
+      "repository": "https://github.com/sinelaw/fresh-plugins#themes/adwaita",
+      "author": "Noam Lewis",
+      "license": "MIT",
+      "keywords": ["theme", "adwaita", "gnome", "gtk", "dark", "light"],
+      "latest_version": "1.0.1",
+      "fresh_min_version": "0.1.0"
     }
   }
 }

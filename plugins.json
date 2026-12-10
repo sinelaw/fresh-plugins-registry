@@ -1,7 +1,7 @@
 {
   "$schema": "./schemas/registry.schema.json",
   "schema_version": 1,
-  "updated": "2026-10-13T00:00:00Z",
+  "updated": "2026-12-10T00:00:00Z",
   "packages": {
     "calculator": {
       "description": "In-editor calculator with expression evaluation",
@@ -86,6 +86,87 @@
      "keywords": ["discord", "rpc", "rich-presence", "presence", "status"],
      "latest_version": "1.0.0",
      "fresh_min_version": "0.1.0"
+    },
+    "cadence": {
+      "description": "Hear the rhythm of your prose: colour sentences by length, a sparkline score under every paragraph, drone warnings and a Rhythm Sheet",
+      "repository": "https://github.com/sinelaw/fresh-plugins#cadence",
+      "author": "Fresh Editor Team",
+      "license": "MIT",
+      "keywords": ["writing", "prose", "rhythm", "sentence", "style", "fiction", "essay", "markdown"],
+      "latest_version": "0.1.0",
+      "fresh_min_version": "0.5.0"
+    },
+    "cellular-automaton": {
+      "description": "Make your code come alive: letters fall like sand, play Conway's Game of Life, or get buried in snow (a port of cellular-automaton.nvim)",
+      "repository": "https://github.com/sinelaw/fresh-plugins#cellular-automaton",
+      "author": "Fresh Editor Team",
+      "license": "MIT",
+      "keywords": ["fun", "animation", "game-of-life", "make-it-rain", "snow", "screensaver", "delight"],
+      "latest_version": "0.1.0",
+      "fresh_min_version": "0.5.0"
+    },
+    "context-basket": {
+      "description": "Hand-pick the exact files and line ranges a coding agent should see, watch the token budget, and copy them out as one prompt bundle",
+      "repository": "https://github.com/sinelaw/fresh-plugins#context-basket",
+      "author": "Fresh Editor Team",
+      "license": "MIT",
+      "keywords": ["ai", "agents", "context", "prompt", "llm", "repomix", "claude", "codex"],
+      "latest_version": "0.1.0",
+      "fresh_min_version": "0.5.11"
+    },
+    "csv": {
+      "description": "CSV/TSV spreadsheet viewer and editor with Lotus 1-2-3 style UI",
+      "repository": "https://github.com/sinelaw/fresh-plugins#csv",
+      "author": "Fresh Editor Team",
+      "license": "MIT",
+      "keywords": ["csv", "tsv", "spreadsheet", "data", "table"],
+      "latest_version": "1.1.0",
+      "fresh_min_version": "0.1.0"
+    },
+    "decode-lens": {
+      "description": "Inline, human-readable annotations for Unix timestamps, JWTs, UUIDv7/ULIDs, base64 and percent-encoded strings",
+      "repository": "https://github.com/sinelaw/fresh-plugins#decode-lens",
+      "author": "Fresh Editor Team",
+      "license": "MIT",
+      "keywords": ["decode", "jwt", "timestamp", "base64", "uuid", "ulid", "inlay", "logs"],
+      "latest_version": "0.1.0",
+      "fresh_min_version": "0.5.0"
+    },
+    "emmet": {
+      "description": "Emmet abbreviation expansion for HTML, CSS, JSX, and more",
+      "repository": "https://github.com/sinelaw/fresh-plugins#emmet",
+      "author": "Fresh Editor Team",
+      "license": "MIT",
+      "keywords": ["emmet", "html", "css", "abbreviation", "expansion", "productivity"],
+      "latest_version": "1.0.1",
+      "fresh_min_version": "0.1.0"
+    },
+    "handmade": {
+      "description": "Authorship ledger for your writing: see which words you typed by hand, which were pasted, and which an agent changed on disk",
+      "repository": "https://github.com/sinelaw/fresh-plugins#handmade",
+      "author": "Fresh Editor Team",
+      "license": "MIT",
+      "keywords": ["writing", "authorship", "provenance", "prose", "ai", "agents", "paste", "human"],
+      "latest_version": "0.1.0",
+      "fresh_min_version": "0.5.0"
+    },
+    "scansion": {
+      "description": "A poet's margin: live syllable counts, colour-coded rhyme scheme letters and form detection (haiku, limerick, sonnet, villanelle…) beside every line of verse",
+      "repository": "https://github.com/sinelaw/fresh-plugins#scansion",
+      "author": "Fresh Editor Team",
+      "license": "MIT",
+      "keywords": ["poetry", "verse", "lyrics", "syllables", "rhyme", "meter", "haiku", "sonnet", "writing", "prose"],
+      "latest_version": "0.1.0",
+      "fresh_min_version": "0.5.11"
+    },
+    "spellcheck": {
+      "description": "Spell checking with hunspell/aspell, real-time highlighting, and correction suggestions",
+      "repository": "https://github.com/sinelaw/fresh-plugins#spellcheck",
+      "author": "Fresh Editor Team",
+      "license": "MIT",
+      "keywords": ["spell", "spellcheck", "hunspell", "aspell", "dictionary"],
+      "latest_version": "1.0.1",
+      "fresh_min_version": "0.1.0"
     }
   }
 }
