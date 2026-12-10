@@ -11,7 +11,7 @@ if [[ $# -ne 1 ]]; then
 fi
 
 REF="$1"
-FRESH_RAW="https://raw.githubusercontent.com/fresh-editor/fresh/${REF}/docs/internal/package-index-template/schemas"
+FRESH_RAW="https://raw.githubusercontent.com/sinelaw/fresh/${REF}/docs/internal/package-index-template/schemas"
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 SCHEMA_DIR="${SCRIPT_DIR}/schemas"

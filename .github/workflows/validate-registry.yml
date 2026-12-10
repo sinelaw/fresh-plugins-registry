@@ -3,17 +3,12 @@ name: Validate Registry
 # Validate the registry JSON files against their JSON schemas on every PR
 # and on pushes to main, so malformed entries are caught before merge.
 on:
+  # Every PR and every push to main, with no path filter: "Validate JSON"
+  # is a required check on main, and a required check that never runs
+  # leaves the PR waiting for it forever.
   pull_request:
-    paths:
-      - "*.json"
-      - "schemas/**"
-      - ".github/workflows/validate-registry.yml"
   push:
     branches: [main]
-    paths:
-      - "*.json"
-      - "schemas/**"
-      - ".github/workflows/validate-registry.yml"
 
 jobs:
   validate:

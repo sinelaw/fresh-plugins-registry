@@ -1,7 +1,7 @@
 {
   "$schema": "./schemas/registry.schema.json",
   "schema_version": 1,
-  "updated": "2026-10-13T00:00:00Z",
+  "updated": "2026-12-10T00:00:00Z",
   "packages": {
     "elixir": {
       "description": "Elixir language support - syntax highlighting and LSP",
@@ -134,6 +134,22 @@
             "hx",
             "syntax"
       ],
+      "latest_version": "0.1.0"
+    },
+    "templ": {
+      "description": "Templ language support - HTML templates for Go with syntax highlighting and LSP integration",
+      "repository": "https://github.com/sinelaw/fresh-plugins#languages/templ",
+      "author": "Noam Lewis",
+      "license": "MIT",
+      "keywords": ["templ", "go", "golang", "html", "template"],
+      "latest_version": "0.1.0"
+    },
+    "zenc": {
+      "description": "Zen-C language support - modern systems programming with syntax highlighting and LSP integration",
+      "repository": "https://github.com/sinelaw/fresh-plugins#languages/zenc",
+      "author": "Noam Lewis",
+      "license": "MIT",
+      "keywords": ["zenc", "zen-c", "systems", "c", "low-level"],
       "latest_version": "0.1.0"
     }
   }
