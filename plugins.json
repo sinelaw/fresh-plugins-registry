@@ -121,7 +121,7 @@
       "license": "MIT",
       "keywords": ["csv", "tsv", "spreadsheet", "data", "table"],
       "latest_version": "1.1.0",
-      "fresh_min_version": "0.1.0"
+      "fresh_min_version": "0.4.2"
     },
     "decode-lens": {
       "description": "Inline, human-readable annotations for Unix timestamps, JWTs, UUIDv7/ULIDs, base64 and percent-encoded strings",
@@ -139,7 +139,7 @@
       "license": "MIT",
       "keywords": ["emmet", "html", "css", "abbreviation", "expansion", "productivity"],
       "latest_version": "1.0.1",
-      "fresh_min_version": "0.1.0"
+      "fresh_min_version": "0.2.24"
     },
     "handmade": {
       "description": "Authorship ledger for your writing: see which words you typed by hand, which were pasted, and which an agent changed on disk",
@@ -166,7 +166,7 @@
       "license": "MIT",
       "keywords": ["spell", "spellcheck", "hunspell", "aspell", "dictionary"],
       "latest_version": "1.0.1",
-      "fresh_min_version": "0.1.0"
+      "fresh_min_version": "0.2.4"
     }
   }
 }
