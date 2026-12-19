@@ -1,7 +1,7 @@
 {
   "$schema": "./schemas/registry.schema.json",
   "schema_version": 1,
-  "updated": "2026-12-10T00:00:00Z",
+  "updated": "2026-12-19T21:35:54Z",
   "packages": {
     "calculator": {
       "description": "In-editor calculator with expression evaluation",
@@ -167,6 +167,15 @@
       "keywords": ["spell", "spellcheck", "hunspell", "aspell", "dictionary"],
       "latest_version": "1.0.2",
       "fresh_min_version": "0.2.4"
+    },
+    "semantic-selection": {
+      "description": "Expand and shrink structural selections in the Fresh terminal editor",
+      "repository": "https://github.com/sp0rk/fresh-semantic-selection",
+      "author": "Julian Jurec",
+      "license": "MIT",
+      "keywords": ["selection", "editing", "yaml", "shell", "json"],
+      "latest_version": "0.1.0",
+      "fresh_min_version": "0.5.13"
     }
   }
 }
