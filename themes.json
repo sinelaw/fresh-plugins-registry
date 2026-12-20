@@ -47,6 +47,15 @@
       "keywords": ["theme", "adwaita", "gnome", "gtk", "dark", "light"],
       "latest_version": "1.0.1",
       "fresh_min_version": "0.1.0"
+    },
+    "calm-dark": {
+      "description": "A calm dark theme with a transparent background and soft, low-contrast chrome. Extends Fresh's built-in flat theme.",
+      "repository": "https://github.com/JohnGabie/fresh-calm-dark",
+      "author": "JohnGabie",
+      "license": "MIT",
+      "keywords": ["color-theme", "theme", "dark", "calm", "transparent"],
+      "latest_version": "1.0.0",
+      "fresh_min_version": "0.5.13"
     }
   }
 }
